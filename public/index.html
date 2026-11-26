@@ -16,7 +16,13 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght,SOFT,WONK@0,9..144,300..700,0..100,0..1;1,9..144,300..700,0..100,0..1&family=Instrument+Sans:ital,wght@0,400..600;1,400&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="/styles.css">
-<script>document.documentElement.classList.add("js");</script>
+<script>
+  /* arm the entrance styles only when JS is actually running; auto-disarm if app.js never arrives */
+  document.documentElement.classList.add("js");
+  window.__cakeryGuard = setTimeout(function () {
+    document.documentElement.classList.remove("js");
+  }, 2500);
+</script>
 </head>
 <body>
 
@@ -226,10 +232,10 @@
       <div class="press-copy">
         <p class="kicker">In the paper</p>
         <blockquote>
-          “Vasudha Jain, head baker at The Cakery — the woman who went against
-          family tradition and became the most successful baker of the town.”
+          Featured in <em>Ambala Bhaskar</em>’s Navratri series — “the woman who went
+          against family tradition and became the most successful baker of the town.”
         </blockquote>
-        <cite>Ambala Bhaskar · Navratri feature</cite>
+        <cite>Ambala Bhaskar · Celebrate the Devi feature</cite>
       </div>
     </div>
   </section>

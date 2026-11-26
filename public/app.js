@@ -167,4 +167,7 @@
     }, { rootMargin: "-45% 0px -45% 0px" });
     sections.forEach((s) => navIo.observe(s));
   }
+
+  /* everything wired: cancel the inline fallback that would otherwise unhide */
+  if (window.__cakeryGuard) clearTimeout(window.__cakeryGuard);
 })();
